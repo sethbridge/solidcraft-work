@@ -1,0 +1,7 @@
+Round 4 - rooftops (2026-11-25)
+Bodies: SPQ 2131 | JUM 4262 | HRT 6635 | SITE 335 | total 13363 (open: 0)
+New: SPQ AHU bank 15 + pipes + roof deck + 14 planters + pergola (6) = 38;
+     JUM AHU 15 + pipes = 17;
+     HRT AHU 17 + pipes + sky terraces T1/T2 (4 decks + glass + 25 planters) = 53
+Build: 647 commands, 94605 ms
+Renders: r04-hrt-terraces.png (HRT ledges top-down), r04-spq-roof.png (SPQ garden + pergola)

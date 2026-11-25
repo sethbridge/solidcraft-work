@@ -41,7 +41,7 @@ measurement notes.
 | [r01](progression/r01/) | Base massing: podiums, towers, cores, window grids, mullions, bands, fins, K-braces, caps | 12,795 | 12,795 | skyline iso; HRT K-brace |
 | [r02](progression/r02/) | Streetscape: streets, sidewalks, streetlights x160, trees x80, crosswalk | +334 | 13,129 | street-level view; Broadway crossing |
 | [r03](progression/r03/) | Entries & plazas: canopies, entry glass, steps, benches, planters, bollards | +126 | 13,255 | JUM S entry; HRT N canopy |
-| r04 | Rooftops: AHU banks, pipes, HRT sky terraces w/ glass + planters, SPQ roof garden + pergola | _pending_ | _pending_ | _pending_ |
+| [r04](progression/r04/) | Rooftops: AHU banks, pipes, HRT sky terraces w/ glass + planters, SPQ roof garden + pergola | +108 | 13,363 | HRT terraces; SPQ roof garden |
 | r05 | Facade refinement: SPQ transoms (1,776), JUM stone piers, HRT girts, belt courses | _pending_ | _pending_ | _pending_ |
 | r06 | Structure expression: HRT mega-columns + outrigger bands, SPQ shadow recesses, JUM reveal channels, expansion fins | _pending_ | _pending_ | _pending_ |
 | r07 | Landscape: HRT reflection pool + memorial pavers, JUM park strip, SPQ plaza pavers, street furniture | _pending_ | _pending_ | _pending_ |
