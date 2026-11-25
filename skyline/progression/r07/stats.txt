@@ -1,0 +1,7 @@
+Round 7 - landscape (2026-11-25)
+Bodies: SPQ 4078 | JUM 4416 | HRT 6755 | SITE 371 | total 15620 (open: 0)
+New: HRT reflection pool (water + 4 walls) + 36 memorial pavers + 6 pool benches;
+     JUM park strip (lawn, 4 paths, 12 trees, 4 benches, 6 lights);
+     SPQ west plaza (120 pavers, 6 trees); SITE: 12 trash cans, 16 bike-rack tubes, 8 hydrants
+Build: 887 commands, 187852 ms
+Renders: r07-hrt-pool.png, r07-jum-park.png
