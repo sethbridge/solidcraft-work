@@ -1,0 +1,6 @@
+Round 1 - base massing (2026-11-25)
+Bodies: SPQ 2051 | JUM 4203 | HRT 6540 | SITE 1 | total 12795 (open: 0)
+Size:   SPQ 63.3x63.3x199.0 m | JUM 79.3x79.3x323.0 m | HRT 76.3x76.3x334.0 m
+Volume: SPQ 426239 m3 | JUM 1176094 m3 | HRT 1573074 m3
+Build:  432 commands, 45988 ms (slowest: solid.cylinder 637 ms)
+Renders: r01-skyline.png (all three, iso), r01-hrt-k.png (HRT K-brace, E elevation)

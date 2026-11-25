@@ -1,0 +1,52 @@
+# NYC trading-firm skyline
+
+Three real Manhattan towers that house three quantitative trading firms, modelled
+at full real scale in SolidCraft (mm, Z up) and refined over **10 cumulative
+review rounds**, each adding hundreds of detail elements.
+
+| Building | Firm | Real address | Architect / year | Height | Signature features |
+|---|---|---|---|---|---|
+| SPQ (x = 0) | Squarepoint Capital | 250 West 55th St | SOM, 2013 | 183 m | Lever-style setback tower on garden podium, full-height stainless vertical fins |
+| JUM (x = 350 m) | Jump Trading | 50 Hudson Yards / 504 W 34th St | Foster + Partners, 2022 | 308 m | Glass + white stone, three stacked blocks with terrace setbacks |
+| HRT (x = 700 m) | Hudson River Trading | 3 World Trade Center / 175 Greenwich St | RSHP, 2018 | 329 m | Glass curtain wall, exposed K-bracing E/W, tapering stages, flat roof |
+
+`skyline/sc/skyline.sc` is the single consolidated design (all three buildings,
+one file). `progression/rNN/` holds each round's saved design, renders and
+measurement notes.
+
+## Method
+
+- Built headless on the Spark via `solidcraft-cli run` from generated command
+  scripts (`gen_skyline.py`, 10 cumulative rounds); "thousands of bodies"
+  achieved with independent-body rectangular patterns (no booleans), appearance
+  assigned to prototypes before patterning.
+- Each round: rebuild from scratch (all-or-nothing), `eval` the saved design
+  (per-body bbox/volume), render 2 views, commit.
+- Reviews are **quantitative** (body counts, bounding boxes, volumes, per-command
+  timings) plus geometric analysis. The session model has no image input and the
+  Bedrock vision key was rejected by `bedrock-runtime` (403) when tested, so
+  screenshots are committed for human review; framing was verified by camera-
+  projection math (target/distance/FOV vs. object extents).
+
+## Known SMLib traps hit (v0.48.1)
+
+- `solid.cone` fails for large |x| base coordinates ("base is out of range" /
+  validation refusal beyond ~10 km); cylinders at the same coordinates are fine.
+- Dimension limit 1e9 mm per box axis (inclusive-boundary error at exactly 1e9).
+
+## Progression
+
+| Round | Theme | New bodies | Total bodies | Render highlights |
+|---|---|---|---|---|
+| [r01](progression/r01/) | Base massing: podiums, towers, cores, window grids, mullions, bands, fins, K-braces, caps | 12,795 | 12,795 | skyline iso; HRT K-brace |
+| r02 | Streetscape: streets, sidewalks, streetlights (80), trees (80), crosswalk | ~ | ~ | _pending_ |
+| r03 | Entries & plazas: canopies, entry glass, steps, benches, planters, bollards | _pending_ | _pending_ | _pending_ |
+| r04 | Rooftops: AHU banks, pipes, HRT sky terraces w/ glass + planters, SPQ roof garden + pergola | _pending_ | _pending_ | _pending_ |
+| r05 | Facade refinement: SPQ transoms (1,776), JUM stone piers, HRT girts, belt courses | _pending_ | _pending_ | _pending_ |
+| r06 | Structure expression: HRT mega-columns + outrigger bands, SPQ shadow recesses, JUM reveal channels, expansion fins | _pending_ | _pending_ | _pending_ |
+| r07 | Landscape: HRT reflection pool + memorial pavers, JUM park strip, SPQ plaza pavers, street furniture | _pending_ | _pending_ | _pending_ |
+| r08 | Interiors: floor slabs through the glazing (all towers), elevator cores, HRT sky-lobby glazing | _pending_ | _pending_ | _pending_ |
+| r09 | Micro-detail: terrace railings, antenna arrays, AC units, manholes, helipad, downlights | _pending_ | _pending_ | _pending_ |
+| r10 | Polish: JUM crown LED strips, SPQ crown cap, HRT crown planters, beacons, driveways, grates | _pending_ | _pending_ | _pending_ |
+
+Per-round measurement notes live in `progression/rNN/stats.txt`.
