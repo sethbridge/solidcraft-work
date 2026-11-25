@@ -1,0 +1,6 @@
+Round 5 - facade refinement (2026-11-25)
+Bodies: SPQ 3919 | JUM 4290 | HRT 6693 | SITE 335 | total 15237 (open: 0)
+New: SPQ mid-window transoms 4x12x37=1776 (minus 28 prototype overlap) + 3 belt
+     rings; JUM stone corner piers 12 + 4 belt rings; HRT N/S girts 42 + 4 belts
+Build: 777 commands, 144281 ms
+Renders: r05-spq-transoms.png, r05-jum-piers.png
