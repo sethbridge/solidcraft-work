@@ -1,0 +1,7 @@
+Round 9 - micro-detail (2026-11-25)
+Bodies: SPQ 4145 | JUM 4506 | HRT 6840 | SITE 425 | total 15916 (open: 0)
+New: terrace railing posts (HRT T1/T2 44, SPQ deck 20), antenna arrays 15,
+     JUM AC condenser units 24, street manholes 10, HRT helipad ring 4,
+     canopy downlights 12
+Build: 982 commands, 223346 ms
+Renders: r09-hrt-roof.png (helipad + antennas), r09-jum-ac.png (AC units on shaft)

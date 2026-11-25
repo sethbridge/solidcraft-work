@@ -46,7 +46,7 @@ measurement notes.
 | [r06](progression/r06/) | Structure expression: HRT mega-columns + outrigger bands, SPQ shadow recesses, JUM reveal channels, expansion fins | +129 | 15,366 | HRT mega-columns; SPQ shadows |
 | [r07](progression/r07/) | Landscape: HRT reflection pool + memorial pavers, JUM park strip, SPQ plaza pavers, street furniture | +254 | 15,620 | HRT pool; JUM park |
 | [r08](progression/r08/) | Interiors: floor slabs through the glazing (all towers), elevator cores, HRT sky-lobby glazing | +167 | 15,787 | JUM slabs; HRT sky lobby |
-| r09 | Micro-detail: terrace railings, antenna arrays, AC units, manholes, helipad, downlights | _pending_ | _pending_ | _pending_ |
+| [r09](progression/r09/) | Micro-detail: terrace railings, antenna arrays, AC units, manholes, helipad, downlights | +129 | 15,916 | HRT roof; JUM AC units |
 | r10 | Polish: JUM crown LED strips, SPQ crown cap, HRT crown planters, beacons, driveways, grates | _pending_ | _pending_ | _pending_ |
 
 Per-round measurement notes live in `progression/rNN/stats.txt`.
