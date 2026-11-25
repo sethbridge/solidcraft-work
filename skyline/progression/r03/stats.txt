@@ -1,0 +1,8 @@
+Round 3 - entries & plazas (2026-11-25)
+Bodies: SPQ 2093 | JUM 4245 | HRT 6582 | SITE 335 | total 13255 (open: 0)
+New per building: 2 canopies (slab+2 cols), 2 entry glass walls, 2 steps,
+     6 benches (seat+2 legs), 5 planters, 9 bollards = 42 bodies
+Timeline fix: features now emitted per-building so timeline.group folders
+     (SPQ/JUM/HRT/SITE) each contain one contiguous run (SMLib requirement)
+Build: 583 commands, 78985 ms
+Renders: r03-jum-entry.png (JUM S entry), r03-hrt-canopy.png (HRT N canopy)
