@@ -1,0 +1,6 @@
+Round 6 - structure expression (2026-11-25)
+Bodies: SPQ 3946 | JUM 4377 | HRT 6708 | SITE 335 | total 15366 (open: 0)
+New: SPQ shadow recesses 24 + expansion fins 3; JUM reveal channels 84 + fins 3;
+     HRT corner mega-columns 4 + outrigger bands 8 + fins 3
+Build: 831 commands, 163525 ms
+Renders: r06-hrt-megacols.png, r06-spq-shadow.png

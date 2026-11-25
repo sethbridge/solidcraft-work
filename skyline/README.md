@@ -43,7 +43,7 @@ measurement notes.
 | [r03](progression/r03/) | Entries & plazas: canopies, entry glass, steps, benches, planters, bollards | +126 | 13,255 | JUM S entry; HRT N canopy |
 | [r04](progression/r04/) | Rooftops: AHU banks, pipes, HRT sky terraces w/ glass + planters, SPQ roof garden + pergola | +108 | 13,363 | HRT terraces; SPQ roof garden |
 | [r05](progression/r05/) | Facade refinement: SPQ transoms x1,776, JUM stone piers, HRT girts, belt courses | +874 | 15,237 | SPQ transoms; JUM piers |
-| r06 | Structure expression: HRT mega-columns + outrigger bands, SPQ shadow recesses, JUM reveal channels, expansion fins | _pending_ | _pending_ | _pending_ |
+| [r06](progression/r06/) | Structure expression: HRT mega-columns + outrigger bands, SPQ shadow recesses, JUM reveal channels, expansion fins | +129 | 15,366 | HRT mega-columns; SPQ shadows |
 | r07 | Landscape: HRT reflection pool + memorial pavers, JUM park strip, SPQ plaza pavers, street furniture | _pending_ | _pending_ | _pending_ |
 | r08 | Interiors: floor slabs through the glazing (all towers), elevator cores, HRT sky-lobby glazing | _pending_ | _pending_ | _pending_ |
 | r09 | Micro-detail: terrace railings, antenna arrays, AC units, manholes, helipad, downlights | _pending_ | _pending_ | _pending_ |
