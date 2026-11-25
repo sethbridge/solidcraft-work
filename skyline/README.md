@@ -47,6 +47,19 @@ measurement notes.
 | [r07](progression/r07/) | Landscape: HRT reflection pool + memorial pavers, JUM park strip, SPQ plaza pavers, street furniture | +254 | 15,620 | HRT pool; JUM park |
 | [r08](progression/r08/) | Interiors: floor slabs through the glazing (all towers), elevator cores, HRT sky-lobby glazing | +167 | 15,787 | JUM slabs; HRT sky lobby |
 | [r09](progression/r09/) | Micro-detail: terrace railings, antenna arrays, AC units, manholes, helipad, downlights | +129 | 15,916 | HRT roof; JUM AC units |
-| r10 | Polish: JUM crown LED strips, SPQ crown cap, HRT crown planters, beacons, driveways, grates | _pending_ | _pending_ | _pending_ |
+| [r10](progression/r10/) | Polish: JUM crown LED strips, SPQ crown cap, HRT crown planters, beacons, driveways, grates | +43 | **15,956** | JUM crown; hero iso; plan |
 
 Per-round measurement notes live in `progression/rNN/stats.txt`.
+
+## Final state (after round 10)
+
+| | SPQ | JUM | HRT | SITE | Total |
+|---|---|---|---|---|---|
+| Bodies | 4,150 | 4,519 | 6,847 | 440 | **15,956** |
+| Envelope (m) | 76.7 × 79.0 × 199.4 | 165.1 × 130.5 × 323.5 | 83.2 × 119.5 × 335.8 | — | — |
+| Volume (m³) | 478,532 | 1,303,038 | 1,723,094 | 80,703 | — |
+
+- 1,038 commands, all-or-nothing build in 249 s on the Spark (GB10 Vulkan).
+- 0 open (unclosed) bodies at every round; timeline grouped into 4 folders
+  (SPQ / JUM / HRT / SITE).
+- Hero render: `progression/r10/r10-skyline-final.png`.

@@ -1,0 +1,6 @@
+Round 10 - polish (2026-11-25)
+Bodies: SPQ 4150 | JUM 4519 | HRT 6847 | SITE 440 | total 15956 (open: 0)
+New: JUM crown LED strips 12 + beacon; SPQ crown cap ring 4 + beacon;
+     HRT crown planters 6 + beacon; SITE driveway aprons 3 + tree grates 12
+Build: 1038 commands, 249497 ms
+Renders: r10-jum-crown.png, r10-skyline-final.png (hero iso), r10-top.png (plan)
