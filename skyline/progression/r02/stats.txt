@@ -1,0 +1,6 @@
+Round 2 - streetscape (2026-11-25)
+Bodies: SPQ 2051 | JUM 4203 | HRT 6540 | SITE 335 | total 13129 (open: 0)
+New: streets (55th + Broadway), sidewalks N/S, 160 streetlights (pole+arm+head),
+     80 trees (trunk+canopy), 10 crosswalk stripes at the intersection
+Build: 484 commands, 59739 ms
+Renders: r02-street.png (street level, SPQ-JUM), r02-xwalk.png (Broadway crossing)

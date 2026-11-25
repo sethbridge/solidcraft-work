@@ -39,7 +39,7 @@ measurement notes.
 | Round | Theme | New bodies | Total bodies | Render highlights |
 |---|---|---|---|---|
 | [r01](progression/r01/) | Base massing: podiums, towers, cores, window grids, mullions, bands, fins, K-braces, caps | 12,795 | 12,795 | skyline iso; HRT K-brace |
-| r02 | Streetscape: streets, sidewalks, streetlights (80), trees (80), crosswalk | ~ | ~ | _pending_ |
+| [r02](progression/r02/) | Streetscape: streets, sidewalks, streetlights x160, trees x80, crosswalk | +334 | 13,129 | street-level view; Broadway crossing |
 | r03 | Entries & plazas: canopies, entry glass, steps, benches, planters, bollards | _pending_ | _pending_ | _pending_ |
 | r04 | Rooftops: AHU banks, pipes, HRT sky terraces w/ glass + planters, SPQ roof garden + pergola | _pending_ | _pending_ | _pending_ |
 | r05 | Facade refinement: SPQ transoms (1,776), JUM stone piers, HRT girts, belt courses | _pending_ | _pending_ | _pending_ |
