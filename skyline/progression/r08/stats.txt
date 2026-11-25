@@ -1,0 +1,7 @@
+Round 8 - interiors (2026-11-25)
+Bodies: SPQ 4116 | JUM 4473 | HRT 6827 | SITE 371 | total 15787 (open: 0)
+New: floor slabs SPQ 37 / JUM 42+7+7 / HRT 43+16+3 (read through 50% glazing);
+     elevator cores x3; HRT sky-lobby (deck + 4 glass walls + 4 piers)
+Volume up: SPQ +50.2k m3, JUM +126.2k, HRT +143.4k (slabs + cores)
+Build: 932 commands, 194700 ms
+Renders: r08-jum-slabs.png, r08-hrt-skylobby.png
