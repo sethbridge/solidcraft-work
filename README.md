@@ -1,46 +1,54 @@
-# One-Inch Box
+# SolidCraft Work
 
-A simple rectangular solid built with [SolidCraft](https://github.com/tangency-labs/solidcraft)
-0.48.1, headless, on a DGX Spark.
+Designs built with [SolidCraft](https://github.com/tangency-labs/solidcraft),
+driven through the SolidCraft MCP server. Each design keeps its sources in its
+own folder; iso renders live in `renders/`.
 
-## Dimensions
+| Design | Iso | Sources |
+|---|---|---|
+| [One-Inch Box](#one-inch-box) | ![one-inch box](renders/oneinchbox-iso.png) | [`oneinchbox.sc`](oneinchbox.sc) |
+| [NYC Trading-Firm Skyline](#nyc-trading-firm-skyline) | ![skyline](renders/skyline-iso.png) | [`skyline/sc/skyline.sc`](skyline/sc/skyline.sc) |
+| [Maldivian Triple-Frame](#maldivian-triple-frame) | ![triple frame](renders/maldivian-tripleframe-iso.png) | [`maldivian-triple-frame/`](maldivian-triple-frame/) |
 
-| Dimension | Value |
-|---|---|
-| Width (Y) | 25.4 mm (1 in) |
-| Length (X) | 50.8 mm (2 in) |
-| Height (Z) | 25.4 mm (1 in) |
-| Volume | 32,774.13 mm³ |
+## One-Inch Box
 
-Body: `OneInchBox` (feature 1, `solid.box`), origin corner at `(0, 0, 0)`.
+![one-inch box, iso](renders/oneinchbox-iso.png)
+
+A plain box: 25.4 × 50.8 × 25.4 mm (1 × 2 × 1 in), one `solid.box` feature,
+volume 32,774.13 mm³. Built headless on a DGX Spark in a single `batch` call
+and verified in-band (`expect: {volume_mm3, bodies, bbox}`).
+
+## NYC Trading-Firm Skyline
+
+![skyline, iso](renders/skyline-iso.png)
+
+Three real Manhattan towers at full real scale — Squarepoint (SOM, 183 m),
+Jump (Foster + Partners, 308 m) and Hudson River Trading (RSHP, 329 m) —
+refined over 10 cumulative review rounds to **15,956 bodies**
+(4,150 + 4,519 + 6,847 + 440 site).
+
+- Consolidated design: `skyline/sc/skyline.sc`
+- Per-round saved designs, renders and measurement notes:
+  [skyline/progression/](skyline/progression/)
+- Full method, round-by-round table and final stats:
+  [skyline/README.md](skyline/README.md)
+
+## Maldivian Triple-Frame
+
+![maldivian triple frame, iso](renders/maldivian-tripleframe-iso.png)
+
+A parametric triple frame for three 11 13/16" × 15 13/16" ocean paintings:
+beveled outer border, mid mullions, and 1/8" glass panels recessed into the
+apertures. All key dimensions are user parameters, so painting size and frame
+proportions scale the whole design.
+
+- Design: `maldivian-triple-frame/maldivian_tripleframe.sc`
+- Parametric foundation (13 linked parameters, no geometry):
+  `maldivian-triple-frame/maldivian_parameters_foundation.sc`
+- Design notes and parameter reference:
+  [maldivian-triple-frame/README.md](maldivian-triple-frame/README.md)
 
 ## Renders
 
-| Iso | Front |
-|---|---|
-| ![iso](renders/oneinchbox-iso.png) | ![front](renders/oneinchbox-front.png) |
-| Top | Right |
-| ![top](renders/oneinchbox-top.png) | ![right](renders/oneinchbox-right.png) |
-
-All renders: 1280×800, GPU (NVIDIA GB10, Vulkan hardware tier), model view.
-
-## How it was made
-
-The design was modeled through the SolidCraft MCP server running headless on the
-Spark (SSH as the stdio transport), not by hand:
-
-```bash
-# one command, verified with expect{} in the same call
-solidcraft-cli mcp --headless --render-gpu
-#   batch → solid.box {length: 50.8, width: 25.4, height: 25.4}
-#   screenshot → iso / front / top / right
-```
-
-Volume and bounding box were checked in-band (`expect: {volume_mm3: 32774.128,
-bodies: 1, bbox: …}` → `ok: true`).
-
-## Open it
-
-```bash
-solidcraft-cli run --in oneinchbox.sc --out box.stp   # or open in the app
-```
+Everything in `renders/` is a SolidCraft GPU model render, 1280 × 800, standard
+iso view, grid and axes off.

@@ -1,0 +1,6 @@
+# SolidCraft
+*.sc.backup
+*.sc~
+*.sc.bak
+.~*.sc.lock
+
