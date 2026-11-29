@@ -9,6 +9,7 @@ own folder; iso renders live in `renders/`.
 | [One-Inch Box](#one-inch-box) | ![one-inch box](renders/oneinchbox-iso.png) | [`oneinchbox.sc`](oneinchbox.sc) |
 | [NYC Trading-Firm Skyline](#nyc-trading-firm-skyline) | ![skyline](renders/skyline-iso.png) | [`skyline/sc/skyline.sc`](skyline/sc/skyline.sc) |
 | [Maldivian Triple-Frame](#maldivian-triple-frame) | ![triple frame](renders/maldivian-tripleframe-iso.png) | [`maldivian-triple-frame/`](maldivian-triple-frame/) |
+| [Birthday Scene](#birthday-scene) | ![birthday scene](renders/birthday-scene-iso.png) | [`birthday-scene/`](birthday-scene/) |
 
 ## One-Inch Box
 
@@ -47,6 +48,21 @@ proportions scale the whole design.
   `maldivian-triple-frame/maldivian_parameters_foundation.sc`
 - Design notes and parameter reference:
   [maldivian-triple-frame/README.md](maldivian-triple-frame/README.md)
+
+## Birthday Scene
+
+![birthday scene, iso](renders/birthday-scene-iso.png)
+
+A lifelike reconstruction of a photograph at full real-world scale: a
+toddler in a white five-point harness, strapped into a high chair with red
+quilted cushions, reaching toward a birthday cake on a side table. Ninety-nine
+parametric features across 78 bodies (~137 M mm³), each build stage verified
+in-band against hand-computed volumes and bounding boxes.
+
+- Design: `birthday-scene/birthday_scene.sc`
+- Scene contents, files and build notes:
+  [birthday-scene/README.md](birthday-scene/README.md)
+- Per-body measurement dump: `birthday-scene/stats.txt`
 
 ## Renders
 
